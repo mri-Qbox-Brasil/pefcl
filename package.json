@@ -29,7 +29,7 @@
     "@commitlint/config-conventional": "^16.0.0",
     "@localazy/cli": "^1.6.0",
     "@types/node": "^18.6.1",
-    "axios": "^0.26.1",
+    "axios": "^0.34.0",
     "husky": "^7.0.4",
     "nodemon": "^2.0.15",
     "nx": "14.4.3",
